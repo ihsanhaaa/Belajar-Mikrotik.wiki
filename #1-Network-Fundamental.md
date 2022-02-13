@@ -95,8 +95,44 @@ Jawaban
 
 > - **IP Range** (IP yang bisa digunakan) = **10.10.10.65 - 10.10.10.78**
 
-
 # 2. IP Public vs IP Private
+
+IP Public -> IP yang bisa diakses dari manapun, misal google, fb, ig. setiap website tersebut memiliki IP Public, karena kita bisa mengaksesnya 
+
+darimanapun melalui hp yang terkoneksi dengan internet 
+
+IP Private -> IP yang hanya bisa diakses dari jaringan lokal
+
+Range IP Private:
+
+10.0.0.0 - 10.255.255.255
+
+172.16.0.0 - 172.31.255.255
+
+192.168.0.0 - 192.168.255.255
+
+note: selain dari IP diatas adalah IP Public, setup jaringan lokal -> pastikan ip yang digunakan adalah ip private
 
 
 # 3. OSI Layer
+
+![osi-layer](https://user-images.githubusercontent.com/64933556/153741139-15904230-7f32-47d1-86a5-8d09bb3d2e52.jpg)
+
+a. pada layer pertama ada namanya **Physical**, salah satu contoh perangkat dalam layer Physical yaitu hub.
+
+hub -> menghubungkan beberapa komputer yang dalam satu subnet
+
+b. pada layer kedua ada namanya **Data Link**, salah satu contoh perangkat dalam layer Physical yaitu switch.
+
+hub -> menghubungkan beberapa komputer yang dalam satu subnet
+
+perbedaan hub dan swicth: hub -> jika komputer mengirim suatu data, data tersebut akan di kirim ke seluruh komputer yang ada, swicth -> jika komputer mengirim suatu data, data tersebut hanya akan di kirim ke tujuannya saja.
+
+
+c. pada layer ketiga ada namanya **Network Layer**, salah satu contoh perangkat dalam layer Physical yaitu router
+
+router -> menghubungkan beberapa komputer yang berada dalam blok subnet yang berbeda
+
+
+
+
